@@ -1,0 +1,106 @@
+Data Set,Event Category,Event Name,Page Type,Page Title,Page Link URL,Est. Rows,Est. Cols,Data Fields,All,Recaps,Single Event quals,Combined event quals,AA Quals,AA Pages,Team quals,Team final,Event finals
+Elite,US National Champs,2025 US National Championships (Senior),AA Day 1,Results - AA Day 1 Xfinity US Championships 2025,https://gigaprogym.com/results-aa-day-1-xfinity-us-championships-2025,24,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,US National Champs,2025 US National Championships (Senior),AA Day 2 Final,Results - AA Finals Xfinity US Championships 2025,https://gigaprogym.com/results-aa-finals-xfinity-us-championships-2025,24,10,"Place, Gymnast Name, 2-Day AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,World Championships,2025 World Championships,AA Final,Results - AA Finals World Championships 2025,https://gigaprogym.com/results-aa-finals-world-championships-2025,24,10,"Place, Country, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,US National Champs,2025 US National Championships (Junior),AA Final,Results - Junior Women AA Finals Xfinity US Championships 2025,https://gigaprogym.com/junior-women-results-aa-finals-xfinity-us-championships-2025,24,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,German Championships,2025 German Championships,AA Final,Results - AA Final German Championships 2025,https://gigaprogym.com/results-aa-final-german-championships-2025,20,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,Pan American Champs,2025 Pan American Championships,AA Final,Results - AA Final Pan Am 2025,https://gigaprogym.com/results-aa-finals-pan-am-2025,24,10,"Place, Country, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,FISU Games,2025 FISU World University Games,AA Final,Results - AA Final FISU Games 2025,https://gigaprogym.com/results-aa-finals-fisu-games,24,10,"Place, Country, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,European Championships,2025 European Championships,AA Final,Results - AA Final European Championships 2025,https://gigaprogym.com/results-aa-finals-european-championships-2025,24,10,"Place, Country, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,AA Final,Results - AA Final Paris 2024,https://gigaprogym.com/results-aa-final-paris-olympics-2024,24,10,"Place, Country, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,World Championships,2025 World Championships,AA Qualifications,Results - AA Qualifications World Championships 2025,https://gigaprogym.com/results-aa-qualifications-world-championships-2025,75,10,"Place, Country, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,1,,,,
+Elite,US Classic,2025 US Classic (Senior),All-Around,Final Results Rankings US Classic 2025,https://gigaprogym.com/final-results-rankings-us-classic-2025,24,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,US Classic,2025 US Classic (Junior),All-Around,Results Rankings Junior Elites US Classic 2025,https://gigaprogym.com/results-rankings-junior-elites-us-classic-2025,24,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,Russia Championships,2025 Russia Championships,All-Around Final,Results - AA Final Russia Championships 2025,https://gigaprogym.com/results-aa-final-russian-championships-2025,24,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,Canadian Championships,2025 Canadian Championships,All-Around Finals,Results - AA Finals Canadian Championships 2025,https://gigaprogym.com/results-aa-finals-canadian-championships-2025,22,10,"Place, Province, Gymnast Name, 2-Day AA Total, VT/UB/BB/FX D-E scores, ND",1,,,,,1,,,
+Elite,Winter Cup,2025 Winter Cup,All-Around Results,Results - All-Around Winter Cup 2025,https://gigaprogym.com/results-aa-finals-winter-cup-2025,24,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Bars Qualifications,Results - Bars Qualifications Paris 2024,https://gigaprogym.com/results-bars-qualification-paris-olympics-2024,45,8,"Place, Country, Gymnast, UB Score, D-score, E-score, Bonus, ND",1,,1,,,,,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Beam Qualifications,Results - Beam Qualifications Paris 2024,https://gigaprogym.com/results-beam-qualification-paris-olympics-2024,45,8,"Place, Country, Gymnast, BB Score, D-score, E-score, Bonus, ND",1,,1,,,,,,
+Elite,US World Team Selection,2025 US World Team Selection,Day 1 - AA,Results - US World Team Selection Day 1 AA 2025,https://gigaprogym.com/results-us-world-team-selection-day-1-aa-2025,18,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,,,1,,,
+Elite,US World Team Selection,2025 US World Team Selection,Day 2 - Event Finals,Results - US World Team Selection Day 2 2025,https://gigaprogym.com/results-us-world-team-selection-day-2-2025,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score (4 apparatus)",1,,,,,,,,1
+Elite,World Championships,2025 World Championships,Event Finals,Results - Event Finals World Championships 2025,https://gigaprogym.com/results-event-finals-world-championships-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,World Cup Series,2025 Doha World Cup,Event Finals,Results - Event Finals Doha World Cup 2025,https://gigaprogym.com/results-event-finals-doha-world-cup-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,World Cup Series,2025 Baku World Cup,Event Finals,Results - Event Finals Baku World Cup 2025,https://gigaprogym.com/results-event-finals-baku-world-cup-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,World Cup Series,2025 Osijek World Cup,Event Finals,Results - Event Finals Osijek World Cup 2025,https://gigaprogym.com/results-event-finals-osijek-world-cup-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,World Cup Series,2025 Antalya World Cup,Event Finals,Results - Event Finals Antalya World Cup 2025,https://gigaprogym.com/results-event-finals-antalya-world-cup-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,World Cup Series,2025 Cottbus World Cup,Event Finals,Results - Event Finals Cottbus World Cup 2025,https://gigaprogym.com/results-event-finals-cottbus-world-cup-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,World Challenge Cup,2025 Paris World Challenge Cup,Event Finals,Results - Event Finals Paris World Challenge Cup 2025,https://gigaprogym.com/results-event-finals-paris-world-challenge-cup-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,US National Champs,2025 US National Championships (Junior),Event Finals,Results - Junior Women Event Finals Xfinity US Championships 2025,https://gigaprogym.com/junior-women-results-aa-finals-xfinity-us-championships-2025,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,German Championships,2025 German Championships,Event Finals,Results - Event Finals German Championships 2025,https://gigaprogym.com/results-event-finals-german-championships-2025,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,Winter Cup,2025 Winter Cup,Event Finals,Results - Event Finals Winter Cup 2025,https://gigaprogym.com/results-event-finals-winter-cup-2025,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,Russia Championships,2025 Russia Championships,Event Finals,Results - Event Finals Russia Championships 2025,https://gigaprogym.com/results-event-finals-russian-championships-2025,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,Pan American Champs,2025 Pan American Championships,Event Finals,Results - Event Finals Pan Am 2025,https://gigaprogym.com/results-event-finals-pan-am-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,US Classic,2025 US Classic (Senior),Event Finals,Results - Event Finals US Classic 2025,https://gigaprogym.com/results-event-finals-us-classic-2025-wag,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,US Classic,2025 US Classic (Junior),Event Finals,Results - Event Finals Junior Elites US Classic 2025,https://gigaprogym.com/results-junior-elite-us-classic-event-finals-2025,32,8,"Place, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,FISU Games,2025 FISU World University Games,Event Finals,Results - Event Finals FISU Games 2025,https://gigaprogym.com/results-event-finals-fisu-games,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,European Championships,2025 European Championships,Event Finals,Results - Event Finals European Championships 2025,https://gigaprogym.com/results-event-finals-european-championships-2025,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,Canadian Championships,2025 Canadian Championships,Event Finals,Results - Event Finals Canadian Championships 2025,https://gigaprogym.com/results-event-finals-canadian-championships-2025,92,8,"Place, Province, Gymnast, Day1+Day2 Apparatus Scores, D-E breakdown, ND (4 apparatus)",1,,,,,,,,1
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Event Finals,Results - Event Finals Paris 2024,https://gigaprogym.com/results-event-finals-paris-olympics-2024,32,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score, Bonus, ND (4 apparatus)",1,,,,,,,,1
+Elite,US National Champs,2025 US National Championships (Senior),Event Finals Day 1,Results - Event Finals Day 1 Xfinity US Championships 2025,https://gigaprogym.com/results-event-apparatus-day-1-xfinity-us-championships-2025,32,8,"Place, Gymnast, Day 1 Apparatus Score, D-score, E-score, ND (4 apparatus)",1,,,,,,,,1
+Elite,US National Champs,2025 US National Championships (Senior),Event Finals Day 2,Results - Event Finals Xfinity US Championships 2025,https://gigaprogym.com/results-event-finals-xfinity-us-championships-2025,32,8,"Place, Gymnast, 2-Day Apparatus Total, Day1+Day2 D-E scores, ND (4 apparatus)",1,,,,,,,,1
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Floor Qualifications,Results - Floor Qualifications Paris 2024,https://gigaprogym.com/results-floor-qualification-paris-olympics-2024,45,8,"Place, Country, Gymnast, FX Score, D-score, E-score, Bonus, ND",1,,1,,,,,,
+Elite,World Cup Series,2025 Doha World Cup,Qualifications,Results - Event Qualifications Doha World Cup 2025,https://gigaprogym.com/results-event-qualifications-doha-world-cup-2025,80,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score (4 apparatus qualifying)",1,,,1,,,,,
+Elite,World Cup Series,2025 Baku World Cup,Qualifications,Results - Event Qualifications Baku World Cup 2025,https://gigaprogym.com/results-event-qualifications-baku-world-cup-2025,80,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score (4 apparatus qualifying)",1,,,1,,,,,
+Elite,World Cup Series,2025 Osijek World Cup,Qualifications,Results - Event Qualifications Osijek World Cup 2025,https://gigaprogym.com/results-event-qualifications-osijek-world-cup-2025,80,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score (4 apparatus qualifying)",1,,,1,,,,,
+Elite,World Cup Series,2025 Antalya World Cup,Qualifications,Results - Event Qualifications Antalya World Cup 2025,https://gigaprogym.com/results-event-qualifications-antalya-world-cup-2025,80,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score (4 apparatus qualifying)",1,,,1,,,,,
+Elite,World Cup Series,2025 Cottbus World Cup,Qualifications,Results - Event Qualifications Cottbus World Cup 2025,https://gigaprogym.com/results-event-qualifications-cottbus-world-cup-2025,80,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score (4 apparatus qualifying)",1,,,1,,,,,
+Elite,World Challenge Cup,2025 Paris World Challenge Cup,Qualifications,Results - Event Qualifications Paris World Challenge Cup 2025,https://gigaprogym.com/results-event-qualifications-paris-world-challenge-cup-2025,80,8,"Place, Country, Gymnast, Apparatus Score, D-score, E-score (4 apparatus qualifying)",1,,,1,,,,,
+Elite,German Championships,2025 German Championships,Qualifications,Results - Qualifications German Championships 2025,https://gigaprogym.com/results-event-qualifications-german-championships-2025,45,10,"Place, Gymnast Name, AA Total, VT/UB/BB/FX D-E scores, Bonus, ND",1,,,1,,,,,
+Elite,FISU Games,2025 FISU World University Games,Qualifications,Results - Qualifications FISU Games 2025,https://gigaprogym.com/results-aa-qualifications-fisu-games,85,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,1,,,,,
+Elite,European Championships,2025 European Championships,Qualifications,Results - Qualifications European Championships 2025,https://gigaprogym.com/results-aa-qualifications-european-championships-2025,95,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,Recap,,1,,,,,
+Elite,World Championships,2025 World Championships,Recap,2025 World Championships Recap Report,https://gigaprogym.com/recap-world-championships-2025,0,0,"Comprehensive event recap with analysis, key takeaways, highlights",1,1,,,,,,,
+Elite,US World Team Selection,2025 US World Team Selection,Recap,Recap - US World Team Selection 2025,https://gigaprogym.com/recap-us-world-team-selection-2025,0,0,"Team selection recap, analysis, athlete performances, selection criteria",1,1,,,,,,,
+Elite,World Cup Series,2025 Doha World Cup,Recap,Recap - Doha World Cup 2025,https://gigaprogym.com/recap-doha-world-cup-2025,0,0,"Event recap, medalists, highlights, key performances",1,1,,,,,,,
+Elite,World Cup Series,2025 Baku World Cup,Recap,Recap - Baku World Cup 2025,https://gigaprogym.com/recap-baku-world-cup-2025,0,0,"Event recap, Chusovitina gold, highlights, analysis",1,1,,,,,,,
+Elite,World Cup Series,2025 Osijek World Cup,Recap,Recap - Osijek World Cup 2025,https://gigaprogym.com/recap-osijek-world-cup-2025,0,0,"Event recap, medalists, highlights, key performances",1,1,,,,,,,
+Elite,World Cup Series,2025 Antalya World Cup,Recap,Recap - Antalya World Cup 2025,https://gigaprogym.com/recap-antalya-world-cup-2025,0,0,"Event recap, Yang Fanyuwei debuts new skill, Pease medals, analysis",1,1,,,,,,,
+Elite,World Cup Series,2025 Cottbus World Cup,Recap,Recap - Cottbus World Cup 2025,https://gigaprogym.com/recap-cottbus-world-cup-2025,0,0,"Event recap, Slovenia vault sweep, China dominance, Chusovitina bronze",1,1,,,,,,,
+Elite,World Challenge Cup,2025 Paris World Challenge Cup,Recap,Recap - Paris World Challenge Cup 2025,https://gigaprogym.com/recap-paris-world-challenge-cup-2025,0,0,"Event recap, Nemour bars gold, Melnikova return, analysis",1,1,,,,,,,
+Elite,US National Champs,2025 US National Championships (Senior),Recap,Recap - Xfinity US Championships 2025,https://gigaprogym.com/recap-xfinity-us-championships-2025,0,0,"Competition recap, Rivera national champion, key performances, analysis",1,1,,,,,,,
+Elite,US National Champs,2025 US National Championships (Junior),Recap,Recap - Junior Women Xfinity US Championships 2025,https://gigaprogym.com/recap-junior-women-xfinity-us-championships-2025,0,0,"Junior competition recap, Moreau national champion, analysis",1,1,,,,,,,
+Elite,German Championships,2025 German Championships,Recap,Recap - German Championships 2025,https://gigaprogym.com/recap-german-championships-2025,0,0,"Event recap, Schönmaier AA champion, analysis",1,1,,,,,,,
+Elite,Winter Cup,2025 Winter Cup,Recap,Recap - Winter Cup 2025,https://gigaprogym.com/recap-winter-cup-2005,0,0,"Event recap, highlights, key performances, analysis",1,1,,,,,,,
+Elite,Pan American Champs,2025 Pan American Championships,Recap,Recap - Pan Am Championships 2025,https://gigaprogym.com/recap-report-pan-am-2025,0,0,"Event recap, USA sweeps team titles, Hang AA gold, analysis",1,1,,,,,,,
+Elite,US Classic,2025 US Classic (Senior),Recap,Recap - US Classic 2025,https://gigaprogym.com/giga-recap-report-us-classic-2025,0,0,"Event recap, Claire Pease wins, analysis",1,1,,,,,,,
+Elite,US Classic,2025 US Classic (Junior),Recap,Recap - Junior Elite US Classic 2025,https://gigaprogym.com/recap-report-junior-elite-us-classic-2025,0,0,"Junior event recap, Lavi Crain wins, analysis",1,1,,,,,,,
+Elite,FISU Games,2025 FISU World University Games,Recap,Recap - FISU Games 2025,https://gigaprogym.com/recap-fisu-games-2025,0,0,"Event recap, Japan team gold, Zhang Yihan AA champion, analysis",1,1,,,,,,,
+Elite,European Championships,2025 European Championships,Recap,Recap - European Championships 2025,https://gigaprogym.com/recap-european-championships-2025,0,0,"Event recap, Italy defends title, Esposito back-to-back AA gold, analysis",1,1,,,,,,,
+Elite,Canadian Championships,2025 Canadian Championships,Recap,Recap - Canadian Championships 2025,https://gigaprogym.com/recap-canadian-championships-2025,0,0,"Event recap, Fontaine wins AA, analysis",1,1,,,,,,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Recap,Recap - Paris 2024 Olympics,https://gigaprogym.com/recap-paris-olympics-2024,0,0,"Complete Olympics recap, USA team gold, Biles dominance, all medalists",1,1,,,,,,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Team Final,Results - Team Final Paris 2024,https://gigaprogym.com/results-team-final-paris-olympics-2024,80,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,,,,,1,
+Elite,Pan American Champs,2025 Pan American Championships,Team Finals,Results - Team Finals Pan Am 2025,https://gigaprogym.com/results-team-finals-pan-am-2025,95,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,,,,,1,
+Elite,FISU Games,2025 FISU World University Games,Team Finals,Results - Team Finals FISU Games,https://gigaprogym.com/results-team-finals-fisu-games,110,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,,,,,1,
+Elite,European Championships,2025 European Championships,Team Finals,Results - Team Finals European Championships 2025,https://gigaprogym.com/results-team-finals-european-championships-2025,105,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,,,,,1,
+Elite,Pan American Champs,2025 Pan American Championships,Team Qualifications,Results - Team Qualifications Pan Am 2025,https://gigaprogym.com/results-team-qualifications-pan-am-2025,75,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,,1,,1,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Team Qualifications,Results - Team Qualifications Paris 2024,https://gigaprogym.com/results-team-qualification-paris-olympics-2024,120,10,"Place, Country, Team Total, Gymnast, Individual Total, VT/UB/BB/FX D-E, ND",1,,,,1,,1,,
+Elite,Paris 2024 Olympics,2024 Paris Olympics,Vault Qualifications,Results - Vault Qualifications Paris 2024,https://gigaprogym.com/results-vault-qualification-paris-olympics-2024,45,8,"Place, Country, Gymnast, VT Score, VT1 D-E, VT2 D-E, Bonus, ND",1,,1,,,,1,,
+,,,,,,,,,75,19,4,9,3,15,3,4,21
+,,,,,,,,,,,,,,,,,
+,COMPREHENSIVE INDEX SUMMARY,,,,,,,,,,,,,,,,
+,Total Pages Indexed:,75,,,,,,,,,,,,,,,
+,Events covered,20,,,,,,,,,,,,,,,
+,Recap/Analysis Pages:,19,,,,,,,,,,,,,,,
+,AA Qualification:,3,,,,,,,,,,,,,,,
+,Single event quals,4,,,,,,,,,,,,,,,
+,Combined Event Qualifications:,9,,,,,,,,,,,,,,,
+,Team Quals,3,,,,,,,,,,,,,,,
+,Team Finals,4,,,,,,,,,,,,,,,
+,AA (non qual) pages,15,,,,,,,,,,,,,,,
+,Combined event finals,21,,,,,,,,,,,,,,,
+,Total Estimated Data Rows:,2625,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+,Event Breakdown:,,,,,,,,,,55.6,13.8,13.45,14.35,14,-0.3,
+,- World Championships:,4 pages,,,,,,,,,(Day 1),5.0 / 9.100*,6.0 / 7.450,6.4 / 7.950,5.8 / 8.200,,
+,- US World Team Selection:,3 pages,,,,,,,,,,112,56.4,14.05,14.15,14,14.2
+,- World Cup Series:,18 pages (6 events × 3 pages each),,,,,,,,,,Final,(Day 2),5.0 / 9.050,6.1 / 8.050,6.1 / 7.900,5.8 / 8.400
+,- World Challenge Cup:,3 pages,,,,,,,,,,,,,,,
+,- US National Championships:,8 pages (5 senior + 3 junior),,,,,,,,,,,,,,,
+,- German Championships:,4 pages,,,,,,,,,,,,,,,
+,- Winter Cup:,3 pages,,,,,,,,,,,,,,,
+,- Russia Championships:,2 pages,,,,,,,,,,,,,,,
+,- Pan American Championships:,5 pages,,,,,,,,,,,,,,,
+,- US Classic:,6 pages (3 senior + 3 junior),,,,,,,,,,,,,,,
+,- FISU World University Games:,5 pages,,,,,,,,,,,,,,,
+,- European Championships:,5 pages,,,,,,,,,,,,,,,
+,- Canadian Championships:,3 pages,,,,,,,,,,,,,,,
+,- Paris 2024 Olympics:,9 pages,,,,,,,,,,,,,,,
